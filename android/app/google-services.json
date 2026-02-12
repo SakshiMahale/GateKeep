@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1231331883",
+    "project_id": "gatekeep-ae59f",
+    "storage_bucket": "gatekeep-ae59f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1231331883:android:9037f5738ac470627e806e",
+        "android_client_info": {
+          "package_name": "com.example.gatekeep"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBftAycq6EDDCYiY0EEtBTQJ8jZ11ld9ss"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
